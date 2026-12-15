@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calsulator_1C36JT_FURAN", "Calsulator_1C36JT_FURAN\Calsulator_1C36JT_FURAN.csproj", "{A39F37E2-4CE5-4435-9FD3-DD42CE96AC4E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A39F37E2-4CE5-4435-9FD3-DD42CE96AC4E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A39F37E2-4CE5-4435-9FD3-DD42CE96AC4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A39F37E2-4CE5-4435-9FD3-DD42CE96AC4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A39F37E2-4CE5-4435-9FD3-DD42CE96AC4E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AE1A0D73-0BB7-45AD-B374-2C50A5D65D00}
+	EndGlobalSection
+EndGlobal

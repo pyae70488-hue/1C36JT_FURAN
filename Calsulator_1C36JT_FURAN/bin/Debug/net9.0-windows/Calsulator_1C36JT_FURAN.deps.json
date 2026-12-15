@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Calsulator_1C36JT_FURAN/1.0.0": {
+        "runtime": {
+          "Calsulator_1C36JT_FURAN.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Calsulator_1C36JT_FURAN/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
